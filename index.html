@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Bienvenue sur le site de Maxime</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<!-- ========================= -->
+
+<div id="boot">
+
+<h1>BIENVENUE</h1>
+
+<p>
+
+Initialisation du serveur...
+
+</p>
+
+<div class="bootBar">
+
+<div class="bootProgress"></div>
+
+</div>
+
+</div>
+
+<!-- ========================= -->
+
+<div class="background"></div>
+
+<div class="noise"></div>
+
+<div class="scanline"></div>
+
+<!-- ========================= -->
+
+<div class="card">
+
+<div class="header">
+
+<h1>
+
+BIENVENUE SUR LE SITE DE MAXIME
+
+</h1>
+
+<p>
+
+Accès privé
+
+</p>
+
+</div>
+
+<div class="status">
+
+<div>
+
+<span class="green"></span>
+
+Serveur sécurisé
+
+</div>
+
+<div>
+
+<span class="green"></span>
+
+Connexion chiffrée
+
+</div>
+
+<div>
+
+<span class="green"></span>
+
+Accès autorisé uniquement avec mot de passe
+
+</div>
+
+</div>
+
+<div class="mission">
+
+<h2>
+
+BIENVENUE
+
+</h2>
+
+<p id="consignes">
+
+Ce site a été créé par Maxime le Grand afin que vous puissiez accéder à un énorme indice concernant le cadeau qu'il vous a préparé.
+
+<br><br>
+
+Mais pour avoir accès à cet indice, vous devez d'abord trouver le mot de passe.
+
+<br><br>
+
+Pour le trouver, il vous suffit de faire le lien entre tous les indices suivants.
+
+<br><br>
+
+Prenez le temps de réfléchir... (pour l'ordre des indices, il faut lire en lignes...)
+
+<br><br>
+
+Bonne chance !!!!!!!!!!!!!!!!! (sarah le code c'est pas 187)
+
+<br><br>
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+<br><br>
+<div class="coords">
+
+<div class="coord">📍 33.519329488976084, -86.81972440180962</div>
+
+<div class="coord">📍 33.58190354951849, -7.606914751910443</div>
+
+<div class="coord">📍 44.8408637626769, -0.5802147282024454</div>
+
+<div class="coord">📍 52.97099059264297, 36.06468251739474</div>
+
+<div class="coord">📍 -37.79947653925458, 144.96510257957766</div>
+
+<div class="coord">📍 42.028482857921944, 35.149495249580234</div>
+
+<div class="coord">📍 18.4982720240521, -88.29369776295374</div>
+
+<div class="coord">📍 27.713513419462448, 85.31377254794657</div>
+
+<div class="coord">📍 50.85689520721063, 0.5661935399786295</div>
+
+<div class="coord">📍 51.21984342550687, 6.775182044955812</div>
+
+<div class="coord">📍 39.770301709718936, 21.182202548937</div>
+
+<div class="coord">📍 50.466092085157655, 4.862579301166681</div>
+
+<div class="coord">📍 41.49873515559037, 2.1561439848681903</div>
+
+</div>
+</p>
+
+</div>
+
+<div class="password">
+
+<h2>
+
+MOT DE PASSE
+
+</h2>
+
+<input
+
+id="password"
+
+type="password"
+
+placeholder="Entrez le mot de passe...">
+
+<button onclick="verifier()">
+
+VALIDER
+
+</button>
+
+</div>
+
+<div class="footer">
+
+<div id="clock"></div>
+
+<a onclick="revele()">
+
+Révéler la réponse
+
+</a>
+
+</div>
+</div>
+
+</div>
+
+<div id="loading">
+
+<h2>
+
+AUTHENTIFICATION...
+
+</h2>
+
+<div class="bar">
+
+<div id="progress"></div>
+
+</div>
+
+<p id="loadingText">
+
+Connexion au serveur...
+
+</p>
+
+</div>
+
+<img
+
+id="logo"
+
+src="logo.png"
+
+alt="Logo">
+
+<div id="autodestruction">
+
+<h2>
+
+⚠ CE MESSAGE VA S'AUTODÉTRUIRE ⚠
+
+</h2>
+
+<p>
+
+Merci d'avoir trouvé le mot de passe.
+
+L'indice disparaîtra dans quelques instants...
+
+</p>
+
+<div id="countdown">
+
+20
+
+</div>
+
+</div>
+
+<div id="flash"></div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
